@@ -1,6 +1,6 @@
 # OrsCartolas: diagrama y diccionario de datos
 
-Fuente: `Cartolas.sql` (SQL Server). El archivo define **18 tablas**. Los nombres, tipos, nulabilidad y relaciones; el propósito se infiere de los nombres y de las descripciones extendidas.
+Fuente: `Cartolas.sql` (SQL Server). El archivo define **18 tablas**. Los nombres, tipos, nulabilidad y relaciones.
 
 ## Diagrama entidad-relación
 
