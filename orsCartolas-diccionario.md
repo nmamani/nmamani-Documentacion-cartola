@@ -203,7 +203,7 @@ Detalle paginado de resultados de consulta asociados a un proceso.
 | NroPagina | int | Sí | Número de página del resultado. |
 
 ### ProcesoLinks
-Bitácora de procesos de descarga relacionados aparentemente con links.
+Bitácora de procesos de descarga relacionados con links.
 
 | Columna | Tipo | Nulo | Descripción |
 |---|---|---:|---|
