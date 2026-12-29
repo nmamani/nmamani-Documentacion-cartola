@@ -6,7 +6,7 @@ Fuente: `Cartolas.sql` (SQL Server). El archivo define **18 tablas**. Los nombre
 
 ![Diagrama de orsCartolas](./Cartolas.png)
 
-## Relaciones entre entidades y cardinalidades
+## Relaciones entre entidades y cardinalidades (MER)
 
 ![Diagrama de orsCartolas](./orsCartolas-MER.drawio.png)
 
