@@ -2,7 +2,7 @@
 
 Fuente: `Cartolas.sql` (SQL Server). El archivo define **18 tablas**. Los nombres, tipos, nulabilidad y relaciones.
 
-## Diagrama físico
+## Diagrama físico (DDL)
 
 ![Diagrama de orsCartolas](./Cartolas.png)
 
